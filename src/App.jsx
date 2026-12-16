@@ -1,11 +1,10 @@
-// App.jsx
-import { Box, IconButton, useTheme } from '@mui/material';
+
+import { Box, IconButton } from '@mui/material';
+import PropTypes from 'prop-types';
 import { Brightness4 as Brightness4Icon, Brightness7 as Brightness7Icon } from '@mui/icons-material';
 import Pokedex from './Pokedex';
 
 function App({ onToggleDarkMode, darkMode }) {
-  const theme = useTheme();
-  
   return (
     <Box
       sx={{
@@ -36,5 +35,10 @@ function App({ onToggleDarkMode, darkMode }) {
     </Box>
   );
 }
+
+App.propTypes = {
+  onToggleDarkMode: PropTypes.func.isRequired,
+  darkMode: PropTypes.bool.isRequired,
+};
 
 export default App;
