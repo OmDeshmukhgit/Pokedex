@@ -33,7 +33,7 @@ spec:
     spec:
       containers:
       - name: pokedex
-        image: ${DOCKER_USER}/pokedex:${IMAGE_TAG}
+        image: ${DOCKER_IMAGE}:${IMAGE_TAG}
         imagePullPolicy: Always
 
         ports:
